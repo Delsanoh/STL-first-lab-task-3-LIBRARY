@@ -1,0 +1,8 @@
+1001|Programmirovanie na C++|2020|Ivanov:Ivan:Ivanovich;Petrov:Petr:Petrovich
+1002|Algoritmy i struktury dannyh|2019|Knut:Donal'd:Ervin;Kormen:Tomas:H.
+1003|Iskusstvo programmirovaniya|1968|Knut:Donal'd:Ervin
+1004|Sovremennyj C++ dlya nachinayushchih|2022|Sidorov:Aleksej:Sergeevich
+1005|Dizajn i arhitektura programm|2015|Martin:Robert:Cecil
+1006|Chistyj kod|2008|Martin:Robert:Cecil
+1007|Grokaem algoritmy|2016|Bhargava:Adit'ya:
+1008|Vvedenie v mashinnoe obuchenie|2021|Smirnov:Mihail:Dmitrievich;Ivanov:Ivan:Ivanovich
